@@ -1,11 +1,11 @@
-import app from "./app.js";
-import dotenv from "dotenv";
+import app from './app.js';
+import dotenv from 'dotenv';
 
 dotenv.config();
 const PORT = process.env.PORT || 3000;
-app.get("/", (req, res) => {
+app.get('/', (req, res) => {
   res.json({
-    message: "Hello from a container!",
+    message: 'Hello from a container!',
     // service: "hello-node",
     // pod: process.env.POD_NAME || "unknown",
     time: new Date().toISOString(),
