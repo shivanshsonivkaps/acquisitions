@@ -2,9 +2,9 @@ import 'dotenv/config';
 
 
 import { drizzle } from 'drizzle-orm/neon-http';
-import {neon} from '@neondatabase/serverless'
-const sql = neon(process.env.DATABASE_URL)
+import {neon} from '@neondatabase/serverless';
+const sql = neon(process.env.DATABASE_URL);
 // const sql = process.env.DB_URL;
-const db = drizzle(sql)
+const db = drizzle(sql);
 
-export {db , sql}
+export {db , sql};
